@@ -1,5 +1,3 @@
-# Benchmarks 
-
 Benchmark legend
 
 ```
