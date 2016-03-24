@@ -6,7 +6,7 @@ to enable.__
 `dat` can interpolate locally to inline query arguments. Let's start with a
 normal SQL statements with arguments
 
-```
+```go
 db.Exec(
     "INSERT INTO (a, b, c, d) VALUES ($1, $2, $3, $4)",
     []interface{}[1, 2, 3, 4],
