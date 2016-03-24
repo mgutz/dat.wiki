@@ -13,7 +13,7 @@ db.Exec(
 )
 ```
 
-When the statement agove gets executed:
+When the statement above gets executed:
 
 1. The driver checks if this SQL has been prepared previously on the current connection, using the SQL as the key
 1. If not, the driver sends the SQL statement to the database to prepare the statement
